@@ -27,3 +27,52 @@ This "business card" is in no way formal, and I wouldnt dare use it in any forma
 
 --------
 # BILL OF MATERIALS
+## To order my card from JLCPCB, depending on the options, the total comes out to around $16.94 INCLUDING SHIPPING
+## The PCB itself costs only $2
+Charge Details
+
+PCB Price
+
+$2.00 
+
+Via Covering:
+
+$0.00
+
+Special Offer:
+
+$2.00
+
+## Economic PCBA Price: $14.94 
+
+Setup Fee:
+
+$8.24
+
+Stencil:
+
+$1.55
+
+Panel:
+
+$0.00
+
+Large Size:
+
+$0.00
+
+Components(4 items):
+
+$1.15
+
+Extended components fee: 
+
+$3.09
+
+SMT Assembly 
+
+$0.05
+
+Nitrogen reflow soldering:
+
+$0.86
